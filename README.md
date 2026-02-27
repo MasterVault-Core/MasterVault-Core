@@ -23,3 +23,16 @@ This project is licensed under the MIT License.
 
 ---
 *Built with precision for the future of decentralized finance.*
+---
+## 🤝 Professional Inquiries & Collaboration
+I am currently open to consulting, architectural discussions, and collaboration opportunities regarding EVM-based DeFi systems and smart contract architecture.
+
+---
+## 🤝 Professional Inquiries & Collaboration
+I am currently open to consulting, architectural discussions, and collaboration opportunities regarding EVM-based DeFi systems and smart contract architecture.
+
+* 📧 **Email:** Walihadshaheen@yahoo.com
+* 📱 **Phone/WhatsApp:** +92 333 3325661
+* 🏗️ **Focus:** MasterVault-Core Architecture & Smart Contract Design
+
+*Note: I maintain a portfolio of private architectural designs and system implementations. If you are interested in discussing system design, security audits, or protocol integration, please reach out via the channels above.*
